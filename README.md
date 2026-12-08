@@ -89,9 +89,16 @@ pip install -r requirements.txt
 1. Download `creditcard.csv` from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
 2. Place `creditcard.csv` in the project root directory or inside a `data/` folder.
 
-### 5. Launch Jupyter Notebook
+### 5. Launch & Verify the Notebook
 ```bash
 jupyter notebook Credit_card_fraud_detection_randomforests.ipynb
+```
+
+> **Configuration Note:** No external API keys or `.env` configuration are required—only the local Kaggle `creditcard.csv` dataset file.
+
+To execute the notebook non-interactively and validate end-to-end reproducibility (once `creditcard.csv` is placed in the repo):
+```bash
+jupyter nbconvert --to notebook --execute Credit_card_fraud_detection_randomforests.ipynb --output verified_output.ipynb
 ```
 
 ---
@@ -102,17 +109,17 @@ jupyter notebook Credit_card_fraud_detection_randomforests.ipynb
 credit_card_fraud_detect_randomforests/
 ├── .gitignore                                      # Prevents accidental upload of 150MB CSV
 ├── Credit_card_fraud_detection_randomforests.ipynb # Full analysis & modeling notebook
+├── LICENSE                                         # MIT License
 ├── README.md                                       # Project documentation & metrics
 └── requirements.txt                                # Environment dependencies
 ```
 
 ---
 
-## 👩‍💻 Author
+## Author
 
-**Ushashree M**  
-- B.Tech Artificial Intelligence & Data Science, Reva University  
-- GitHub: [@usha1101](https://github.com/usha1101)  
+**Ushashree M** — Computer Science & Engineering, REVA University  
+GitHub: [@usha1101](https://github.com/usha1101)
 
 ---
 
